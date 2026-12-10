@@ -32,14 +32,14 @@
         "mastodon": "https://muenchen.social/@FreifunkMUC"
     },
     "state": {
-        "nodes": 1800,
+        "nodes": 1794,
         "focus": [
             "infrastructure/backbone",
             "Public Free Wifi",
             "Local services and content",
             "Free internet access"
         ],
-        "lastchange": "2026-12-09T05:07:16+00:00"
+        "lastchange": "2026-12-10T05:07:38+00:00"
     },
     "feeds": [
         {
