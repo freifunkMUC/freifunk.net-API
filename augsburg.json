@@ -21,14 +21,14 @@
         "twitter": "@FreifunkMUC"
     },
     "state": {
-        "nodes": 43,
+        "nodes": 41,
         "focus": [
             "infrastructure/backbone",
             "Public Free Wifi",
             "Local services and content",
             "Free internet access"
         ],
-        "lastchange": "2026-12-11T05:07:29+00:00"
+        "lastchange": "2026-12-12T05:06:34+00:00"
     },
     "feeds": [
         {
