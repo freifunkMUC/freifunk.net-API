@@ -21,14 +21,14 @@
         "ml": "freifunkulm@lists.freifunk-ulm.de"
     },
     "state": {
-        "nodes": 75,
+        "nodes": 74,
         "focus": [
             "infrastructure/backbone",
             "Public Free Wifi",
             "Local services and content",
             "Free internet access"
         ],
-        "lastchange": "2026-12-13T05:06:37+00:00"
+        "lastchange": "2026-12-14T05:07:29+00:00"
     },
     "feeds": [
         {
