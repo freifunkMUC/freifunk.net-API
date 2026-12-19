@@ -63,7 +63,7 @@
         "donations": {
             "bankaccount": {
                 "IBAN": "DE73 7025 0150 0029 4939 13",
-                "BIC": " BYLADEM1KMS",
+                "BIC": "BYLADEM1KMS",
                 "usage": "FFMUC Spende"
             }
         }
@@ -94,6 +94,9 @@
                 },
                 {
                     "network": "185.150.99.0/24"
+                },
+                {
+                    "network": "141.98.138.0/24"
                 }
             ]
         },
@@ -126,6 +129,11 @@
             "serviceName": "DNS-over-TLS",
             "serviceDescription": "DNS-over-TLS Server",
             "externalUri": "dot.ffmuc.net"
+        },
+        {
+            "serviceName": "DNS64",
+            "serviceDescription": "DNS64 Server (DNS-over-HTTPS, DNS-over-TLS)",
+            "externalUri": "dns64.ffmuc.net"
         },
         {
             "serviceName": "Etherpad",
