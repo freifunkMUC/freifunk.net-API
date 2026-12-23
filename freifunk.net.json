@@ -32,14 +32,14 @@
         "mastodon": "https://social.ffmuc.net/@freifunkMUC"
     },
     "state": {
-        "nodes": 1754,
+        "nodes": 1752,
         "focus": [
             "infrastructure/backbone",
             "Public Free Wifi",
             "Local services and content",
             "Free internet access"
         ],
-        "lastchange": "2026-12-22T05:05:28+00:00"
+        "lastchange": "2026-12-23T05:05:46+00:00"
     },
     "feeds": [
         {
